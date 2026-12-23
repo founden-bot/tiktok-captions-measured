@@ -1,6 +1,6 @@
 """Which TikToks have captions, in which language, and whether TikTok hands their files over to this machine.
 
-    pip install "yt-dlp[default,curl-cffi]" && python tests/measure.py [videos per account]
+    pip install "yt-dlp[default]" && python tests/measure.py [videos per account]
 
 Reads the newest videos of the public accounts in accounts.txt with yt-dlp and prints one line a video. Only the captions
 TikTok itself has are read: no video is downloaded and no account is needed."""
