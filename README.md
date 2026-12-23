@@ -8,6 +8,24 @@ git clone https://github.com/founden-bot/tiktok-captions-measured && cd tiktok-c
 pip install "yt-dlp[default,curl-cffi]" && python tests/measure.py 3
 ```
 
+## What it found on 23 December 2026
+
+The three newest videos of 58 accounts, 174 in all, read from an office line and by [eight GitHub machines](../../actions/workflows/measure.yml), each with an address of its own.
+
+| | Office line | GitHub machines |
+|---|---|---|
+| Details came | 172 of 174 | 172 of 174 |
+| Had captions | 112 | 111 or 112 |
+| Caption files came | all | all |
+| Seconds a video, median | 0.7 | 0.6 to 0.7 |
+
+- **A cloud server is not refused.** For YouTube the same kind of machine gets [almost nothing](https://github.com/founden-bot/youtube-transcripts-measured).
+- **By kind of account:** news 53 of 75 videos, teachers 21 of 27, business and technology 17 of 30, entertainment 21 of 42.
+- **An English translation comes first.** Four videos had two tracks, the words spoken (Spanish or Arabic) and TikTok's own English translation, and all four listed the translation first. TikTok marks each track: `ASR` is what it heard, `LC` what the creator wrote, `MT` a translation. yt-dlp drops that mark.
+- With or without `curl-cffi` the machines got the same.
+
+These are large accounts. Small ones may differ, and so may thousands of videos an hour: this test asks for 174.
+
 It reads the newest videos of the public accounts in `tests/accounts.txt`. No video is downloaded and no account is needed.
 
 Made by [Suprsonic](https://suprsonic.ai/?utm_source=tiktok-captions-measured&utm_medium=github). Not affiliated with TikTok or yt-dlp.
