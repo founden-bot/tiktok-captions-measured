@@ -28,5 +28,11 @@ These are large accounts. Small ones may differ, and so may thousands of videos 
 
 It reads the newest videos of the public accounts in `tests/accounts.txt`. No video is downloaded and no account is needed.
 
+To read one TikTok's captions without any code, paste its link at
+[suprsonic.ai/tiktok-transcript](https://suprsonic.ai/tiktok-transcript?utm_source=tiktok-captions-measured&utm_medium=github).
+For a whole account,
+[pick its videos](https://suprsonic.ai/tiktok-profile-transcripts?utm_source=tiktok-captions-measured&utm_medium=github) and
+save the transcripts as one file.
+
 Made by [Suprsonic](https://suprsonic.ai/?utm_source=tiktok-captions-measured&utm_medium=github). Not affiliated with TikTok or yt-dlp.
 MIT license.
