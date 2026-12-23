@@ -1,0 +1,8 @@
+# News and public broadcasters
+nhk_news dwnews rtve tagesschau lemondefr france24 cnnbrasil nos sbsnews detikcom aljazeera trtworld telemundo bbcnews npr washingtonpost cnn nbcnews abcnews skynews guardian dailymail cbsnews nytimes elpais larepubblica
+# Teachers and explainers
+tedtoks hubermanlab nasa natgeo nasaearth duolingo khanacademy crashcourse hankgreen1 billnye mitopencourseware
+# Business and technology
+openai mkbhd garyvee alexhormozi shopify canva adobe google microsoft amazon sabrina_ramonov
+# Creators and entertainment
+khaby.lame gordonramsayofficial therock charlidamelio mrbeast zachking bellapoarch addisonre willsmith netflix spotify nba fifaworldcup redbull
