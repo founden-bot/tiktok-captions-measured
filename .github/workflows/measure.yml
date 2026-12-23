@@ -14,13 +14,15 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        machine: [1, 2, 3, 4, 5, 6, 7, 8]
+        machine: [1, 2, 3, 4]
+        # With curl-cffi yt-dlp asks TikTok the way an ordinary browser does; without it, it warns that it cannot.
+        extras: ["default,curl-cffi", "default"]
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
-      - run: pip install -q "yt-dlp[default,curl-cffi]"
+      - run: pip install -q "yt-dlp[${{ matrix.extras }}]"
       - run: python tests/measure.py 3
         env:
           AT_ONCE: 4
